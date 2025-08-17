@@ -1,0 +1,92 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OxLibrary\OxLibrary.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="ControlFactory\BatchUpdate\BatchUpdateForm.cs" />
+    <Compile Update="ControlFactory\BatchUpdate\BatchUpdatePanel.cs" />
+    <Compile Update="ControlFactory\Controls\ButtonEdit.cs" />
+    <Compile Update="ControlFactory\Controls\CustomControl.cs" />
+    <Compile Update="ControlFactory\Controls\CustomItemsControl.cs" />
+    <Compile Update="ControlFactory\Controls\Fields\FieldEditor.cs" />
+    <Compile Update="ControlFactory\Controls\Fields\FieldListControl.cs" />
+    <Compile Update="ControlFactory\Controls\Fields\FieldsPanel.cs" />
+    <Compile Update="ControlFactory\Controls\Links\LinkButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\Links\LinkButtonList.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\Links\LinkEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\Links\LinksListControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\CustomItemEditor.cs" />
+    <Compile Update="ControlFactory\Controls\CustomItemsContainerControl.cs" />
+    <Compile Update="ControlFactory\Controls\CustomMovableItemsControl.cs" />
+    <Compile Update="ControlFactory\Controls\TreeItemsControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\TreeMovableItemsControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\ListMovableItemsControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Controls\Sorting\SortingEditor.cs" />
+    <Compile Update="ControlFactory\Controls\Sorting\SortingListControl.cs" />
+    <Compile Update="ControlFactory\Controls\Sorting\SortingPanel.cs" />
+    <Compile Update="ControlFactory\Filter\CategoriesTree.cs" />
+    <Compile Update="ControlFactory\Filter\CategoryEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Filter\CategoriesControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ControlFactory\Filter\QuickFilterPanel.cs" />
+    <Compile Update="ControlFactory\FunctionsPanel.cs" />
+    <Compile Update="Editor\DAOEditor.cs" />
+    <Compile Update="Editor\UniqueKeyViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Grid\ItemsGridToolBar.cs" />
+    <Compile Update="Grid\ItemsRootGridLinkToolStripMenuItem.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Grid\TableView.cs" />
+    <Compile Update="ItemsFace.cs" />
+    <Compile Update="Settings\ControlFactory\Controls\IconContent\IconMappingControl.cs" />
+    <Compile Update="Settings\ControlFactory\Controls\IconContent\IconMappingEditor.cs" />
+    <Compile Update="Settings\Export\ExportSettingsForm.cs" />
+    <Compile Update="Settings\SettingsForm.cs" />
+    <Compile Update="Statistic\RootStatisticPanel.cs" />
+    <Compile Update="Summary\SummaryPanel.cs" />
+    <Compile Update="Summary\SummaryView.cs" />
+    <Compile Update="View\ItemCard.cs" />
+    <Compile Update="View\ItemIcon.cs" />
+    <Compile Update="View\ItemInfo.cs" />
+    <Compile Update="View\ItemsView.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="ControlFactory\Controls\Fields\FieldEditor.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Settings\Export\ExportSettingsForm.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
